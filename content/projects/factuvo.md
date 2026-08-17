@@ -5,7 +5,7 @@ draft = false
 tags = ["project", "go", "startup", "postmortem"]
 +++
 
-## [Factuvo](https://factuvo.fr) -- Link may expire after 2027
+## Factuvo
 
 I have a family member in France who is an English teacher. In 2026, new regulations were being put into place in France that were complicating the invoicing and reporting process. Having made good progress over the last year or two of development and finally starting to feel confident in my abilities, I decided this was a good opportunity for a startup. That way, I could both help my family members and create an app targeted specifically at independent French teachers that could maybe turn a profit.
 
