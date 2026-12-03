@@ -44,4 +44,4 @@ This is what I ended up with. Many options are greyed out, but that is because u
 
 This design also allows you to drag the questions on the right to reorder them.
 
-By the time you read this, it will should be accessible at [TQuiz.app](https://tquiz.app/en)
+By the time you read this, it will should be accessible at [TQuiz.app](https://tquiz.app/en?utm_source=thyamix.com&utm_medium=blog-post&utm_campaign=08-31-august-devlog)
