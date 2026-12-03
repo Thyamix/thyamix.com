@@ -1,8 +1,8 @@
 +++
-title = 'Starting the Quiz App'
+title = 'Starting tquiz.app'
 date = 2026-08-31T12:00:00+02:00
 draft = false
-tags = ["project", "quiz-app", "devlog"]
+tags = ["project", "tquiz", "devlog"]
 +++
 
 # A new project
@@ -15,7 +15,7 @@ During the development, I will also document it here with a monthly devlog. This
 
 # Month 1 (August 2026)
 
-The primary objective for this first month was to try and get an MVP and design the style of the front-end. But that is not what I ended up spending most of my time on. Instead, I spent far too much time designing a new workflow I could use to both get the advantages of AI, while maintaining full ownership and understanding of the codebase and decisions. Although I won't discuss this method yet, I will be writing a blog post about it that will be linked [here]() once I have tested it more and have a better idea of its ups and downs. This will likely be around October.
+The primary objective for this first month was to try and get an MVP and design the style of the front-end. But that is not what I ended up spending most of my time on. Instead, I spent far too much time designing a new workflow I could use to both get the advantages of AI, while maintaining full ownership and understanding of the codebase and decisions. Although I won't discuss this method yet, I will be writing a blog post about it that will be linked here (edit: This wont be happening, I ended up not likely the workflow) once I have tested it more and have a better idea of its ups and downs. This will likely be around October.
 
 Once I did actually get to the project, the first thing I needed was to pick a stack, and that was not too hard, I just picked what I know best.
 
@@ -29,7 +29,7 @@ When I was building Factuvo, I had decided to handle user accounts, authenticati
 
 And finally, I got to the design. This part took a good few hours. I am no front-end developer, I far prefer working on the back-end. So I decided to heavily use AI. However getting AI to produce a site that does not look like every other is not easy. But after trying various ideas, I came up with this.
 
-![Quiz app homepage picture](/images/devlog/001-quizapp-homepage.png)
+![TQuiz.app homepage picture](/images/devlog/001-quizapp-homepage.png)
 
 I believe this reached the right balance between a school-like look while also not looking too childish. And quite importantly, it also did not look like a generic AI frontend.
 
@@ -40,6 +40,8 @@ Next, actually creating the quizzes. For this I had 2 main requirements.
 
 This is what I ended up with. Many options are greyed out, but that is because until I have a functional MVP, I will keep everything as simple as possible.
 
-![Quiz app create quiz page picture](/images/devlog/002-quizapp-new-quiz-page.png)
+![TQuiz.app create quiz page picture](/images/devlog/002-quizapp-new-quiz-page.png)
 
 This design also allows you to drag the questions on the right to reorder them.
+
+By the time you read this, it will should be accessible at [TQuiz.app](https://tquiz.app/en)
